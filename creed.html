@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – The Creed</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .creed-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            background: rgba(0,0,0,0.4);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 2rem;
+            color: #fff;
+        }
+        .creed-container h2 {
+            color: #f5c542;
+        }
+        .creed-container p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: #bdbaff;
+        }
+        .audio-player {
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="creed-container">
+            <h2>The Chaotic Good Guild Creed</h2>
+            <p>Kindness Calls: We look out for the underdog, offer help to those in need, and champion compassion over cruelty.</p>
+            <p>Chaos Clears: We shake up stale structures, question unjust systems, and carve creative paths toward a more equitable world.</p>
+            <p>Clever Courage Fights Fear: We face challenges with wit and bravery, using humor and heart to overcome adversity.</p>
+            <p>Through mischief and mercy, we forge a better future together.</p>
+            <div class="audio-player">
+                <!-- Replace with the path to your MP3 file -->
+                <audio controls>
+                    <source src="audio/chaotic_kindness_uprising.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

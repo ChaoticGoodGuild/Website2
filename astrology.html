@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Astrological Chart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .astro-form {
+            max-width: 600px;
+            margin: 4rem auto;
+            background: rgba(0,0,0,0.4);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #fff;
+        }
+        .astro-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .astro-form input {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+        }
+        .astro-form button {
+            width: 100%;
+        }
+        .chart-placeholder {
+            margin-top: 2rem;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 8px;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #bdbaff;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="astro-form">
+            <h2 style="color:#f5c542;">Generate Your Chart</h2>
+            <label>
+                Date of Birth:
+                <input type="date" id="dob">
+            </label>
+            <label>
+                Time of Birth:
+                <input type="time" id="tob">
+            </label>
+            <label>
+                Place of Birth:
+                <input type="text" id="pob" placeholder="City, Country">
+            </label>
+            <button class="btn btn-primary" id="chartButton">Generate Chart</button>
+            <div class="chart-placeholder" id="chartPlaceholder" style="display:none;">
+                <p>Your birth chart would appear here. (Feature coming soon!)</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById('chartButton').addEventListener('click', () => {
+        document.getElementById('chartPlaceholder').style.display = 'block';
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

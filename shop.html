@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Alignment Test</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main id="alignmentMain">
+        <h1>Alignment Test</h1>
+        <p>Answer the following 30 statements honestly. Select the option that best reflects your level of agreement (1 – Strongly Disagree to 4 – Strongly Agree). Two of these questions are attention checks to ensure careful responses. Your progress is displayed below.</p>
+        <div id="progressContainer">
+            <div id="progressBar"></div>
+        </div>
+        <div id="questionContainer"></div>
+        <div id="navigationButtons"></div>
+
+        <div id="emailGate" style="display:none;">
+            <h2>Almost there!</h2>
+            <p>Enter your email address to reveal your alignment result. We’ll send you your score and occasionally share updates from the guild.</p>
+            <input type="email" id="emailInput" placeholder="Email Address">
+            <button class="btn btn-primary" id="revealButton">Reveal Result</button>
+        </div>
+
+        <div id="resultsContainer" style="display:none;"></div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/alignment.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

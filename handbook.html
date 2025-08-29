@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Trickster’s Handbook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .handbook-container {
+            max-width: 800px;
+            margin: 4rem auto;
+            background: rgba(0,0,0,0.4);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 2rem;
+            color: #fff;
+        }
+        .handbook-container h2 {
+            color: #f5c542;
+        }
+        .handbook-container ul {
+            list-style: disc;
+            padding-left: 1.5rem;
+        }
+        .handbook-container li {
+            margin-bottom: 0.75rem;
+            color: #bdbaff;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="handbook-container">
+            <h2>The Trickster’s Handbook</h2>
+            <ul>
+                <li>Break convention when it stands in the way of justice.</li>
+                <li>Laugh often; humor disarms fear and heals hearts.</li>
+                <li>Share your spoils with those who have less.</li>
+                <li>Question authority and encourage others to do the same.</li>
+                <li>Be clever in your rebellion, compassionate in your mischief.</li>
+                <li>Uplift your fellow guildmates and celebrate their victories.</li>
+                <li>Always leave the world a little kinder (and a little more interesting) than you found it.</li>
+            </ul>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

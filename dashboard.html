@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .dashboard-container {
+            max-width: 700px;
+            margin: 4rem auto;
+            background: rgba(0,0,0,0.4);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 2rem;
+            color: #fff;
+            text-align: center;
+        }
+        .dashboard-container h2 {
+            color: #f5c542;
+        }
+        .alignment-summary {
+            margin-top: 1.5rem;
+            background: rgba(0,0,0,0.5);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        .dashboard-links {
+            margin-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+        .dashboard-links a {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            background: #8a4fd1;
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="dashboard-container">
+            <h2>Hello, Adventurer!</h2>
+            <p id="welcomeMessage"></p>
+            <div class="alignment-summary" id="alignmentSummary" style="display:none;"></div>
+            <div class="dashboard-links">
+                <a href="calendar.html">View Calendar</a>
+                <a href="video.html">Watch Videos</a>
+                <a href="fortune.html">Get a Fortune</a>
+                <a href="astrology.html">Astrological Chart</a>
+                <a href="creed.html">The Creed</a>
+                <a href="handbook.html">Handbook</a>
+            </div>
+            <button class="btn btn-secondary" id="logoutBtn" style="margin-top:1.5rem;">Log Out</button>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Fortune Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .fortune-wrapper {
+            max-width: 600px;
+            margin: 4rem auto;
+            text-align: center;
+            color: #fff;
+            position: relative;
+        }
+        .fortune-wrapper::before {
+            content:'';
+            background-image: url('images/fortune_bg_comp.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.2;
+            top:0; left:0; right:0; bottom:0;
+            position:absolute;
+            z-index:-1;
+        }
+        .fortune-display {
+            background: rgba(0,0,0,0.6);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 12px;
+            backdrop-filter: blur(5px);
+        }
+        .fortune-display h2 {
+            color: #f5c542;
+        }
+        .fortune-display p {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+        }
+        .fortune-display button {
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="fortune-wrapper">
+            <div class="fortune-display">
+                <h2>Your Fortune Awaits</h2>
+                <p id="fortuneText">Press the button to receive your fortune…</p>
+                <button class="btn btn-primary" id="fortuneButton">Reveal Fortune</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+        const fortunes = [
+          "Your kindness will spark a chain of joy today.",
+          "A bold decision brings unexpected allies.",
+          "Embrace the chaos; it hides a hidden gift.",
+          "Your courage will inspire someone in need.",
+          "An act of mischief will lead to laughter.",
+          "Today you’ll find strength in vulnerability.",
+          "A playful idea will bloom into something grand.",
+          "Trust your intuition; it guides with wisdom.",
+          "Sharing your talents brings mutual reward.",
+          "A chance encounter lights your creative fire.",
+          "Your resilience turns obstacles into stepping stones.",
+          "A moment of generosity returns tenfold.",
+          "Cleverness and compassion will open doors.",
+          "An old challenge holds a new opportunity.",
+          "Your honesty earns deep respect today.",
+          "Laughter is your superpower—use it freely.",
+          "Bold moves make room for brighter paths.",
+          "Patience paves the way to unexpected success.",
+          "Kindness is your compass; follow where it points.",
+          "You are on the brink of a brilliant idea."
+        ];
+        document.getElementById('fortuneButton').addEventListener('click', () => {
+            const index = Math.floor(Math.random() * fortunes.length);
+            document.getElementById('fortuneText').textContent = fortunes[index];
+        });
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

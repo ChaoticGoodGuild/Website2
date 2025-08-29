@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaotic Good Guild – Home</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-icon">
+            <span>Chaotic&nbsp;Good&nbsp;Guild</span>
+        </a>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </div>
+        <ul id="navList">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alignment.html">Alignment Test</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li class="requires-login"><a href="calendar.html">Calendar</a></li>
+            <li class="requires-login"><a href="creed.html">Creed</a></li>
+            <li class="requires-login"><a href="handbook.html">Handbook</a></li>
+            <li id="loginItem"><a href="login.html">Login</a></li>
+            <li id="accountItem" class="requires-login"><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <img src="images/logo_gold.png" alt="Chaotic Good Guild logo" class="logo-img">
+        <h1>Kindness&nbsp;Calls, Chaos&nbsp;Clears, Clever&nbsp;Courage&nbsp;Fights&nbsp;Fear</h1>
+        <p>Welcome to the Chaotic Good Guild – a community where compassion meets rebellion and creativity knows no bounds.</p>
+        <div class="actions">
+            <a href="alignment.html" class="btn btn-primary">Take the Alignment Test</a>
+            <a href="shop.html" class="btn btn-secondary">Visit the Shop</a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="card">
+            <img src="images/star_gold_rays.png" alt="Alignment Test" class="card-icon">
+            <h3>Alignment Test</h3>
+            <p>Discover where you fall on the chaotic–good spectrum with our interactive quiz.</p>
+            <a href="alignment.html">Start Now →</a>
+        </div>
+        <div class="card">
+            <img src="images/star_gold_rays.png" alt="Shop" class="card-icon">
+            <h3>Shop</h3>
+            <p>Find apparel, accessories and more inspired by the guild. Coming soon with full Printify integration.</p>
+            <a href="shop.html">Explore →</a>
+        </div>
+        <div class="card requires-login">
+            <img src="images/star_gold_rays.png" alt="Video Hub" class="card-icon">
+            <h3>Video Hub</h3>
+            <p>Watch our latest TikTok and YouTube content. Logged‑in members can browse by category.</p>
+            <a href="video.html">Watch Videos →</a>
+        </div>
+        <div class="card requires-login">
+            <img src="images/star_gold_rays.png" alt="Fortune Generator" class="card-icon">
+            <h3>Fortune Generator</h3>
+            <p>Get a one‑click buff or affirmation to inspire your day.</p>
+            <a href="fortune.html">Get a Fortune →</a>
+        </div>
+        <div class="card requires-login">
+            <img src="images/star_gold_rays.png" alt="Astrological Chart" class="card-icon">
+            <h3>Astrological Chart</h3>
+            <p>Chart the heavens and see how the stars align with your destiny.</p>
+            <a href="astrology.html">Chart Your Stars →</a>
+        </div>
+        <div class="card requires-login">
+            <img src="images/star_gold_rays.png" alt="Creed" class="card-icon">
+            <h3>The Creed</h3>
+            <p>Read the Chaotic Good Guild’s guiding principles.</p>
+            <a href="creed.html">Explore →</a>
+        </div>
+        <div class="card requires-login">
+            <img src="images/star_gold_rays.png" alt="Handbook" class="card-icon">
+            <h3>The Trickster’s Handbook</h3>
+            <p>Learn the playful rules of our guild and how we bring mischief for good.</p>
+            <a href="handbook.html">Read →</a>
+        </div>
+        <div class="card">
+            <img src="images/star_gold.png" alt="Community" class="card-icon">
+            <h3>Discord Community</h3>
+            <p>Join the guild’s message board and connect with like‑minded adventurers.</p>
+            <a href="discord.html">Join Discord →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Chaotic Good Guild. All rights reserved.</p>
+    </footer>
+
+    <!-- Main script -->
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
